@@ -187,7 +187,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 <section class="aisles" id="aisles"><div class="wrap">
   <div class="kick">Shop by aisle</div>
   <h2>What's on the racks and shelves</h2>
-  <p class="lead">Pick an aisle. Everything here is in the store at 852 East Main Street. Message us to check sizes or set something aside.</p>
+  <p class="lead">Pick an aisle to see what's in the store at 852 East Main Street. Message us to check sizes and availability.</p>
   <div class="tags" id="tags">
     <button class="tag on" data-k="outfits">Outfits</button><button class="tag" data-k="wraps">Head wraps &amp; bags</button>
     <button class="tag" data-k="body">Body &amp; hair care</button><button class="tag" data-k="beads">Beads &amp; jewelry</button>
@@ -274,16 +274,25 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <g fill='#fff' opacity='.85'><circle cx='84' cy='84' r='5'/><circle cx='0' cy='84' r='4'/><circle cx='168' cy='84' r='4'/><circle cx='84' cy='0' r='4'/><circle cx='84' cy='168' r='4'/></g></svg>`;
   $('bolt').style.backgroundImage = 'url("data:image/svg+xml,' + encodeURIComponent(tile) + '")';
   const A = {
-    outfits: { h: 'Outfits & wedding attire', p: 'Racks of African print dresses, skirts and shirts, plus traditional attire for weddings and cultural events.', l: ['Dresses', 'Skirts', "Men's shirts", 'Wedding attire', 'Kaftans'], pics: ['outfits', 'rack3', 'dresses'] },
+    outfits: { h: 'Outfits & wedding attire', p: 'Racks of African print dresses, skirts and shirts, plus traditional attire for weddings and cultural events.', l: ['Dresses', 'Skirts', "Men's shirts", 'Wedding attire'], pics: ['outfits', 'rack3', 'dresses'] },
     wraps: { h: 'Head wraps & bags', p: 'Head wraps ready to tie, and printed bags to match your outfit.', l: ['Head wraps', 'Bags', 'Accessories'], pics: ['wraps', 'wall', 'rack4'] },
     body: { h: 'Body & hair care', p: 'Shea butter, African black soap, oils and Chebe hair products on the shelves.', l: ['Shea butter', 'Black soap', 'Oils', 'Chebe'], pics: ['oils', 'shea', 'chebe'] },
-    beads: { h: 'Beads & jewelry', p: 'Beads, bracelets and jewelry, including the copper bracelets customers come looking for.', l: ['Copper bracelets', 'Beads', 'Jewelry'], pics: ['shelves', 'shelves2', 'aisle'] }
+    beads: { h: 'Beads & jewelry', p: 'Beads, bracelets and jewelry, including the copper bracelets customers come looking for.', l: ['Copper bracelets', 'Beads', 'Jewelry'], pics: null }
   };
+
+  function beads() {
+    const cols = ['#bf1e2e', '#f2a81d', '#1f8a4c', '#13306b', '#fff', '#b87333', '#e85d8a'];
+    let g = '';
+    for (let r = 0; r < 7; r++) { const y0 = 40 + r * 34;
+      for (let i = 0; i < 26; i++) { const x = 30 + i * 21, y = y0 + Math.sin(i / 3 + r) * 10 + i * 0.6, c = cols[(i + r * 2) % cols.length], rr = (r === 3) ? 8 : 6;
+        g += `<circle cx="${x}" cy="${y}" r="${rr}" fill="${c}" stroke="#1b1a24" stroke-width="1"/>`; } }
+    return `<svg viewBox="0 0 600 300" role="img" aria-label="Illustration of bead strands" style="grid-column:1/-1;width:100%;height:280px;background:#fbf5ea;border:2px dashed #d8c8a8">${g}<text x="300" y="290" text-anchor="middle" font-family="Chivo" font-size="13" fill="#5f5a66">illustration: ask for today's beads and bracelets</text></svg>`;
+  }
   function show(k) {
     const a = A[k];
     document.querySelectorAll('.tag').forEach(t => t.classList.toggle('on', t.dataset.k === k));
     $('aH').textContent = a.h; $('aP').textContent = a.p; $('aL').innerHTML = a.l.map(x => `<li>${x}</li>`).join('');
-    $('aPics').innerHTML = a.pics.map(p => `<img src="img/${p}.jpg" alt="${a.h} at Marconta Africa House" loading="lazy">`).join('');
+    $('aPics').innerHTML = a.pics ? a.pics.map(p => `<img src="img/${p}.jpg" alt="${a.h} at Marconta Africa House" loading="lazy">`).join('') : beads();
     $('aBtn').href = `https://wa.me/${WA}?text=` + encodeURIComponent(`Hello Marconta Africa House, I'd like to ask about ${a.h.toLowerCase()}.`);
     if (window.gsap && !matchMedia('(prefers-reduced-motion: reduce)').matches) gsap.from('#aPics img', { y: 16, opacity: 0, duration: .4, stagger: .06 });
   }
