@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Marconta Africa House | African Clothing, Beauty &amp; Crafts · Olde Towne East, Columbus</title>
+<meta name="description" content="Marconta Africa House, 852 East Main Street, Columbus OH: your source for everything African. Traditional outfits and wedding attire, head wraps and bags, shea butter, black soap and Chebe, beads and copper bracelets. Black owned and women led. 5.0 on Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Chivo:ital,wght@0,400;0,600;0,800;1,400&display=swap">
+<style>
+/* Marconta Africa House: no logo found (IG, FB, Maps checked); owner Dwehnah, bio "Your source for everything African,
+   Black Owned and Women led 🇱🇷". Look from HER SHOP and roots: wax-print fabric bolts, Liberian red/white/blue,
+   Ankara gold and green. Structure (new): a drawn wax-print bolt that unrolls behind the hero; pinked-edge fabric
+   swatch photos; "shop by aisle" with price-tag tabs; a fitting-room curtain section (reviews: she adjusts clothes
+   in the store); a shipping label section ("we'll ship to you"); exact reviews; ask-about-an-item -> WhatsApp.
+   Abril Fatface + Chivo. */
+:root { --red: #bf1e2e; --blue: #13306b; --blue-d: #0b1f4a; --gold: #f2a81d; --green: #1f8a4c; --cream: #fbf5ea; --sand: #f1e4cc;
+  --ink: #1b1a24; --mute: #5f5a66; --head: "Abril Fatface", Georgia, serif; --sans: "Chivo", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 17.5px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--head); font-weight: 400; letter-spacing: .005em; }
+.kick { font: 800 12px/1 var(--sans); letter-spacing: .26em; text-transform: uppercase; color: var(--red); }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 24px; background: var(--red); color: #fff; text-decoration: none; font: 800 15px/1 var(--sans);
+  letter-spacing: .04em; border: 2px solid var(--red); border-radius: 4px; cursor: pointer; box-shadow: 4px 4px 0 var(--blue-d); }
+.btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--blue-d); }
+.btn.blue { background: var(--blue); border-color: var(--blue); box-shadow: 4px 4px 0 var(--gold); }
+.btn.line { background: #fff; color: var(--blue); border-color: var(--blue); }
+
+/* top: Liberian stripes strip + nav */
+.stripes { height: 10px; background: repeating-linear-gradient(180deg, var(--red) 0 2px, #fff 2px 4px); }
+nav.top { position: sticky; top: 0; z-index: 30; background: var(--cream); border-bottom: 2px solid var(--ink); }
+nav.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 12px; }
+.brand { text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.brand .star { width: 34px; height: 34px; background: var(--blue); display: grid; place-items: center; border-radius: 4px; }
+.brand b { font: 400 25px/1 var(--head); }
+.brand small { display: block; font: 800 10px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--mute); margin-top: 3px; }
+.links { display: flex; gap: 24px; font: 600 15px var(--sans); }
+.links a { text-decoration: none; } .links a:hover { color: var(--red); }
+.menu-btn { display: none; white-space: nowrap; background: var(--blue); color: #fff; border: 0; border-radius: 4px; padding: 10px 14px; font: 800 14px var(--sans); cursor: pointer; }
+.drawer { display: none; }
+
+/* HERO: a wax-print bolt unrolling behind */
+.hero { position: relative; overflow: hidden; padding: 80px 0 90px; background: var(--blue-d); color: #fff; }
+.bolt { position: absolute; inset: 0; opacity: .9; background-size: 168px 168px; animation: unroll 40s linear infinite; }
+@keyframes unroll { to { background-position: 168px 336px; } }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,31,74,.96) 0%, rgba(11,31,74,.86) 46%, rgba(11,31,74,.25) 75%, transparent); }
+.hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: center; }
+.hero .kick { color: var(--gold); }
+.hero h1 { margin: 16px 0 14px; font-size: clamp(44px, 6vw, 82px); line-height: 1; }
+.hero h1 em { font-style: normal; color: var(--gold); }
+.hero p { font-size: 19px; color: #dce3f5; max-width: 30em; margin: 0 0 28px; }
+.ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+.owned { display: inline-flex; align-items: center; gap: 10px; margin-top: 28px; background: #fff; color: var(--ink); padding: 9px 14px; border-radius: 4px; font: 800 13.5px var(--sans); letter-spacing: .04em; }
+.owned .flag { width: 30px; height: 20px; position: relative; background: repeating-linear-gradient(180deg, var(--red) 0 1.8px, #fff 1.8px 3.6px); }
+.owned .flag::before { content: "★"; position: absolute; left: 0; top: 0; width: 12px; height: 10px; background: var(--blue); color: #fff; font-size: 8px; line-height: 10px; text-align: center; }
+.swatches { position: relative; height: 500px; }
+.sw { position: absolute; background: #fff; padding: 10px 10px 34px; box-shadow: 0 24px 40px -18px rgba(0,0,0,.7);
+  clip-path: polygon(0 3%,3% 0,6% 3%,9% 0,12% 3%,15% 0,18% 3%,21% 0,24% 3%,27% 0,30% 3%,33% 0,36% 3%,39% 0,42% 3%,45% 0,48% 3%,51% 0,54% 3%,57% 0,60% 3%,63% 0,66% 3%,69% 0,72% 3%,75% 0,78% 3%,81% 0,84% 3%,87% 0,90% 3%,93% 0,96% 3%,100% 0,100% 100%,0 100%); }
+.sw img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sw span { position: absolute; left: 12px; bottom: 9px; font: 800 12px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); }
+.sw.a { left: 4%; top: 0; width: 56%; height: 300px; transform: rotate(-4deg); }
+.sw.b { right: 0; top: 70px; width: 46%; height: 260px; transform: rotate(5deg); }
+.sw.c { left: 18%; bottom: 0; width: 50%; height: 230px; transform: rotate(2deg); }
+
+/* AISLES: sand paper with woven basket weave texture */
+.aisles { position: relative; padding: 100px 0; background-color: var(--sand);
+  background-image: repeating-linear-gradient(45deg, rgba(120,80,30,.07) 0 6px, transparent 6px 12px), repeating-linear-gradient(-45deg, rgba(120,80,30,.07) 0 6px, transparent 6px 12px); }
+.aisles h2, .fit h2, .ship h2, .voices h2, .visit h2 { margin: 12px 0 10px; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.04; }
+.aisles .lead { color: var(--mute); max-width: 34em; }
+.tags { display: flex; gap: 14px; flex-wrap: wrap; margin: 34px 0 26px; }
+.tag { position: relative; background: #fff; border: 2px solid var(--ink); padding: 12px 18px 12px 30px; font: 800 15px var(--sans); cursor: pointer; color: var(--ink);
+  clip-path: polygon(14px 0, 100% 0, 100% 100%, 14px 100%, 0 50%); }
+.tag::before { content: ""; position: absolute; left: 12px; top: 50%; width: 8px; height: 8px; border-radius: 50%; background: var(--sand); border: 2px solid var(--ink); transform: translateY(-50%); }
+.tag.on { background: var(--red); color: #fff; border-color: var(--red); }
+.aisle { display: grid; grid-template-columns: 1fr 1.2fr; gap: 40px; align-items: center; background: #fff; border: 2px solid var(--ink); padding: 26px; box-shadow: 8px 8px 0 var(--blue); }
+.aisle h3 { margin: 0 0 10px; font-size: 38px; }
+.aisle p { color: var(--mute); margin: 0 0 16px; }
+.aisle ul { margin: 0 0 22px; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.aisle li { background: var(--cream); border: 1.5px solid #e6d6b8; padding: 7px 12px; font: 600 14px var(--sans); }
+.pics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pics img { width: 100%; height: 230px; object-fit: cover; display: block; }
+.pics img:first-child { grid-column: 1 / -1; height: 260px; }
+
+/* FITTING ROOM: curtain folds */
+.fit { position: relative; overflow: hidden; padding: 100px 0; color: #fff; background-color: #8e1422;
+  background-image: repeating-linear-gradient(90deg, rgba(0,0,0,.22) 0 14px, rgba(255,255,255,.05) 14px 30px, rgba(0,0,0,.12) 30px 44px); }
+.fit::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 26px; background: repeating-linear-gradient(90deg, #c9a24a 0 12px, transparent 12px 44px), linear-gradient(#5a0c15, #5a0c15); }
+.fit .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 50px; align-items: center; position: relative; }
+.fit .kick { color: var(--gold); }
+.fit p { color: #f6d9dc; font-size: 18.5px; }
+.fit blockquote { margin: 24px 0 0; padding: 22px 24px; background: rgba(255,255,255,.1); border-left: 5px solid var(--gold); font: italic 400 18px/1.6 var(--sans); }
+.fit blockquote b { display: block; margin-top: 10px; font: 800 12px var(--sans); letter-spacing: .16em; font-style: normal; color: var(--gold); }
+.tape { background: var(--gold); color: var(--ink); padding: 26px; transform: rotate(-2deg); box-shadow: 0 24px 40px -20px rgba(0,0,0,.6);
+  background-image: repeating-linear-gradient(90deg, rgba(0,0,0,.6) 0 1.5px, transparent 1.5px 12px); background-size: 100% 14px; background-repeat: no-repeat; padding-top: 34px; }
+.tape h3 { margin: 0 0 12px; font-size: 30px; }
+.tape ol { margin: 0; padding-left: 20px; display: grid; gap: 8px; font-weight: 600; }
+
+/* SHIP: parcel paper + shipping label */
+.ship { position: relative; padding: 100px 0; background-color: #c9a57a;
+  background-image: repeating-linear-gradient(0deg, rgba(90,60,30,.12) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgba(255,255,255,.08) 0 2px, transparent 2px 9px); }
+.ship .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+.label { background: #fff; border: 2px solid var(--ink); padding: 24px; font-family: var(--sans); box-shadow: 0 24px 40px -22px rgba(0,0,0,.5); transform: rotate(1.5deg); }
+.label .row { display: grid; grid-template-columns: 90px 1fr; gap: 10px; padding: 10px 0; border-bottom: 1.5px dashed #c9b99a; }
+.label .row b { font: 800 11px var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--mute); }
+.label .bars { height: 54px; margin-top: 16px; background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 4px, var(--ink) 4px 7px, transparent 7px 9px, var(--ink) 9px 10px, transparent 10px 14px); }
+.ship p { font-size: 18.5px; color: #3b2b1a; }
+
+/* VOICES: kente-like woven border on cream */
+.voices { position: relative; padding: 100px 0; background: var(--cream); }
+.voices::before, .voices::after { content: ""; position: absolute; left: 0; right: 0; height: 18px;
+  background: linear-gradient(90deg, var(--gold) 0 25%, var(--green) 25% 50%, var(--red) 50% 75%, var(--blue) 75%) 0 0 / 96px 18px; }
+.voices::before { top: 0; } .voices::after { bottom: 0; }
+.vgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 30px; }
+.v { background: #fff; border: 2px solid var(--ink); padding: 24px; position: relative; }
+.v:nth-child(2) { box-shadow: 8px 8px 0 var(--gold); } .v:nth-child(1) { box-shadow: 8px 8px 0 var(--red); } .v:nth-child(3) { box-shadow: 8px 8px 0 var(--green); }
+.v p { margin: 0 0 14px; font-size: 16.5px; }
+.v b { font: 800 12px var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--mute); }
+.stars { color: var(--gold); letter-spacing: .15em; font-size: 18px; }
+
+/* VISIT */
+.visit { position: relative; padding: 100px 0; background-color: var(--blue);  color: #fff;
+  background-image: radial-gradient(circle at 20px 20px, rgba(255,255,255,.06) 6px, transparent 7px); background-size: 40px 40px; }
+.visit .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
+.visit .kick { color: var(--gold); }
+.visit dl { display: grid; gap: 14px; margin: 22px 0; }
+.visit dt { font: 800 12px var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+.visit dd { margin: 4px 0 0; color: #e6ebf8; }
+.visit dd a { text-decoration: none; border-bottom: 2px solid var(--gold); }
+.visit iframe { width: 100%; height: 230px; border: 3px solid #fff; display: block; }
+form.ask { background: #fff; color: var(--ink); padding: 28px; border: 2px solid var(--ink); box-shadow: 8px 8px 0 var(--red); display: grid; gap: 14px; }
+form.ask h3 { margin: 0; font-size: 30px; }
+form.ask label { display: grid; gap: 6px; font: 800 11.5px var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--mute); }
+form.ask input, form.ask select, form.ask textarea { font: 400 16.5px var(--sans); padding: 12px 14px; border: 2px solid #d8c8a8; border-radius: 4px; background: var(--cream); color: var(--ink); width: 100%; }
+form.ask .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+footer { background: var(--blue-d); color: #b9c3dd; padding: 30px 0; font-size: 14.5px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+@media (max-width: 900px) {
+  .links, nav.top .btn { display: none; } .menu-btn { display: inline-block; }
+  .drawer.open { display: grid; position: fixed; inset: 78px 0 auto 0; z-index: 29; background: var(--cream); border-bottom: 2px solid var(--ink); padding: 8px 20px 18px; }
+  .drawer a { text-decoration: none; padding: 12px 0; border-bottom: 1px solid #e6d6b8; font: 400 21px var(--head); }
+  .hero .wrap, .aisle, .fit .wrap, .ship .wrap, .visit .grid { grid-template-columns: 1fr; gap: 30px; }
+  .hero::after { background: linear-gradient(180deg, rgba(11,31,74,.95) 0%, rgba(11,31,74,.8) 60%, rgba(11,31,74,.5)); }
+  .swatches { height: 380px; } .sw.a { height: 220px; } .sw.b { height: 190px; top: 50px; } .sw.c { height: 170px; }
+  .vgrid { grid-template-columns: 1fr; }
+  .pics img, .pics img:first-child { height: 180px; }
+}
+@media (max-width: 480px) { form.ask .two { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .bolt { animation: none; } }
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<div class="stripes" aria-hidden="true"></div>
+<nav class="top"><div class="wrap">
+  <a class="brand" href="#top"><span class="star"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1 l2.6 6 6.4.5-4.9 4.2 1.5 6.3L10 14.6 4.4 18l1.5-6.3L1 7.5l6.4-.5z" fill="#fff"/></svg></span>
+    <span><b>Marconta</b><small>Africa House</small></span></a>
+  <div class="links"><a href="#aisles">Shop</a><a href="#fit">Fittings</a><a href="#ship">Shipping</a><a href="#visit">Visit</a></div>
+  <a class="btn" href="#visit">Ask about an item</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer">☰ Menu</button>
+</div></nav>
+<div class="drawer" id="drawer"><a href="#aisles">Shop</a><a href="#fit">Fittings</a><a href="#ship">Shipping</a><a href="#visit">Visit &amp; ask</a></div>
+
+<header class="hero" id="top">
+  <div class="bolt" id="bolt" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="kick">852 East Main Street · Olde Towne East, Columbus</div>
+      <h1>Your source for <em>everything African.</em></h1>
+      <p>Traditional outfits and wedding attire, head wraps and bags, shea butter, black soap and Chebe, beads and copper bracelets. Come in, or send a message and we'll ship to you.</p>
+      <div class="ctas"><a class="btn" href="#aisles">See what's in store →</a><a class="btn line" href="#visit">Ask about an item</a></div>
+      <div class="owned"><span class="flag" aria-hidden="true"></span>Black owned &amp; women led</div>
+    </div>
+    <div class="swatches" aria-label="Photos from inside Marconta Africa House">
+      <div class="sw a"><img src="img/racks.jpg" alt="Racks of African print outfits at Marconta Africa House"><span>Outfits</span></div>
+      <div class="sw b"><img src="img/wraps.jpg" alt="Head wraps and bags on the wall"><span>Head wraps &amp; bags</span></div>
+      <div class="sw c"><img src="img/oils.jpg" alt="Shelves of oils and body care"><span>Body care</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="aisles" id="aisles"><div class="wrap">
+  <div class="kick">Shop by aisle</div>
+  <h2>What's on the racks and shelves</h2>
+  <p class="lead">Pick an aisle. Everything here is in the store at 852 East Main Street. Message us to check sizes or set something aside.</p>
+  <div class="tags" id="tags">
+    <button class="tag on" data-k="outfits">Outfits</button><button class="tag" data-k="wraps">Head wraps &amp; bags</button>
+    <button class="tag" data-k="body">Body &amp; hair care</button><button class="tag" data-k="beads">Beads &amp; jewelry</button>
+  </div>
+  <div class="aisle" id="aisle" aria-live="polite">
+    <div><h3 id="aH"></h3><p id="aP"></p><ul id="aL"></ul><a class="btn blue" id="aBtn" target="_blank" rel="noopener">Ask about this aisle →</a></div>
+    <div class="pics" id="aPics"></div>
+  </div>
+</div></section>
+
+<section class="fit" id="fit"><div class="wrap">
+  <div>
+    <div class="kick">The fitting room</div>
+    <h2>Fitted for you, right in the store</h2>
+    <p>Buying for a wedding or a cultural event? Customers say the owner helps them choose, advises on colours, and adjusts the clothes to fit before they leave.</p>
+    <blockquote>"The owner is kind, respectful, and even adjusts the clothes to fit you IN THE STORE!! She helped me find a nice skirt for the occasion and even gave me advice about what colors would look good."<b>Google review</b></blockquote>
+  </div>
+  <div class="tape">
+    <h3>Dressing for an occasion?</h3>
+    <ol><li>Tell us the event and the date</li><li>Try on outfits in the store</li><li>Get colour advice</li><li>Have it adjusted to fit</li></ol>
+  </div>
+</div></section>
+
+<section class="ship" id="ship"><div class="wrap">
+  <div>
+    <div class="kick" style="color:#7a1220">Not in Columbus?</div>
+    <h2>Send a message, we'll ship to you</h2>
+    <p>See something you like? Message Marconta Africa House with a photo or description, and we'll arrange shipping to you.</p>
+    <a class="btn" href="#visit">Ask about shipping →</a>
+  </div>
+  <div class="label" aria-label="Shipping label illustration">
+    <div class="row"><b>From</b><span>Marconta Africa House<br>852 East Main St, Columbus, OH 43205</span></div>
+    <div class="row"><b>To</b><span>You, wherever you are</span></div>
+    <div class="row"><b>Contents</b><span>Something beautiful and African</span></div>
+    <div class="bars" aria-hidden="true"></div>
+  </div>
+</div></section>
+
+<section class="voices"><div class="wrap">
+  <div class="kick">5.0 on Google</div>
+  <h2>What customers say <span class="stars" aria-label="five stars">★★★★★</span></h2>
+  <div class="vgrid">
+    <div class="v"><p>"I came here because I am heading to a Congolese wedding on Thursday and needed a traditional wedding dress! She was so sweet and helped me pick out the most gorgeous dress!"</p><b>Google review · 6 months ago</b></div>
+    <div class="v"><p>"I had been searching for copper bracelets for months with no luck but my patience and persistence paid off when I found this place. I purchased beautiful quality bracelets for a very reasonable price."</p><b>Google review</b></div>
+    <div class="v"><p>"Owner is very knowledgeable and takes her time explaining the products!!"</p><b>Google review</b></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap grid">
+  <div>
+    <div class="kick">Visit</div>
+    <h2>Come by the shop</h2>
+    <dl>
+      <div><dt>Address</dt><dd>852 East Main Street, Columbus, OH 43205 (Olde Towne East)</dd></div>
+      <div><dt>Call / WhatsApp</dt><dd><a href="https://wa.me/16142904425" target="_blank" rel="noopener">614-290-4425</a></dd></div>
+      <div><dt>Pay</dt><dd>Cash and contactless</dd></div>
+      <div><dt>Follow</dt><dd><a href="https://www.instagram.com/marcontaafricahouse/" target="_blank" rel="noopener">Instagram @marcontaafricahouse</a></dd></div>
+    </dl>
+    <iframe loading="lazy" title="Map: Marconta Africa House" src="https://www.google.com/maps?q=39.9581124,-82.9766549&z=16&output=embed"></iframe>
+  </div>
+  <form class="ask" id="ask">
+    <h3>Ask about an item</h3>
+    <label>What are you looking for?<select name="w"><option>Traditional outfit</option><option>Wedding attire</option><option>Head wrap / bag</option><option>Shea butter, black soap or oils</option><option>Chebe / hair care</option><option>Beads &amp; bracelets</option><option>Something else</option></select></label>
+    <div class="two"><label>Size (if clothing)<input name="s" placeholder="e.g. M, 12, 2XL"></label><label>Pick up or ship?<select name="h"><option>Pick up in store</option><option>Ship to me</option></select></label></div>
+    <label>Occasion / notes<textarea name="m" rows="3" placeholder="e.g. a wedding on Saturday, colours I like"></textarea></label>
+    <label>Your name<input name="n" required></label>
+    <button class="btn" type="submit" style="justify-content:center">Send on WhatsApp →</button>
+  </form>
+</div></section>
+
+<footer><div class="wrap"><div>© Marconta Africa House · Black owned &amp; women led</div><div>852 East Main Street, Columbus, OH</div></div></footer>
+
+<script>
+(function () {
+  const WA = '16142904425', $ = id => document.getElementById(id);
+  const mb = $('menuBtn'), dr = $('drawer');
+  mb.addEventListener('click', () => { const o = dr.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
+  dr.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { dr.classList.remove('open'); mb.setAttribute('aria-expanded', false); }));
+  // wax-print bolt drawn in SVG: concentric circles, leaves and dots in Liberian + Ankara colours
+  const tile = `<svg xmlns='http://www.w3.org/2000/svg' width='168' height='168'><rect width='168' height='168' fill='#13306b'/>
+    <g fill='none' stroke-width='7'><circle cx='42' cy='42' r='30' stroke='#f2a81d'/><circle cx='42' cy='42' r='17' stroke='#bf1e2e'/><circle cx='126' cy='126' r='30' stroke='#1f8a4c'/><circle cx='126' cy='126' r='17' stroke='#f2a81d'/></g>
+    <circle cx='42' cy='42' r='6' fill='#fff'/><circle cx='126' cy='126' r='6' fill='#fff'/>
+    <path d='M126 12 C146 30 146 54 126 72 C106 54 106 30 126 12Z' fill='#bf1e2e'/><path d='M42 96 C62 114 62 138 42 156 C22 138 22 114 42 96Z' fill='#f2a81d'/>
+    <g fill='#fff' opacity='.85'><circle cx='84' cy='84' r='5'/><circle cx='0' cy='84' r='4'/><circle cx='168' cy='84' r='4'/><circle cx='84' cy='0' r='4'/><circle cx='84' cy='168' r='4'/></g></svg>`;
+  $('bolt').style.backgroundImage = 'url("data:image/svg+xml,' + encodeURIComponent(tile) + '")';
+  const A = {
+    outfits: { h: 'Outfits & wedding attire', p: 'Racks of African print dresses, skirts and shirts, plus traditional attire for weddings and cultural events.', l: ['Dresses', 'Skirts', "Men's shirts", 'Wedding attire', 'Kaftans'], pics: ['outfits', 'rack3', 'dresses'] },
+    wraps: { h: 'Head wraps & bags', p: 'Head wraps ready to tie, and printed bags to match your outfit.', l: ['Head wraps', 'Bags', 'Accessories'], pics: ['wraps', 'wall', 'rack4'] },
+    body: { h: 'Body & hair care', p: 'Shea butter, African black soap, oils and Chebe hair products on the shelves.', l: ['Shea butter', 'Black soap', 'Oils', 'Chebe'], pics: ['oils', 'shea', 'chebe'] },
+    beads: { h: 'Beads & jewelry', p: 'Beads, bracelets and jewelry, including the copper bracelets customers come looking for.', l: ['Copper bracelets', 'Beads', 'Jewelry'], pics: ['shelves', 'shelves2', 'aisle'] }
+  };
+  function show(k) {
+    const a = A[k];
+    document.querySelectorAll('.tag').forEach(t => t.classList.toggle('on', t.dataset.k === k));
+    $('aH').textContent = a.h; $('aP').textContent = a.p; $('aL').innerHTML = a.l.map(x => `<li>${x}</li>`).join('');
+    $('aPics').innerHTML = a.pics.map(p => `<img src="img/${p}.jpg" alt="${a.h} at Marconta Africa House" loading="lazy">`).join('');
+    $('aBtn').href = `https://wa.me/${WA}?text=` + encodeURIComponent(`Hello Marconta Africa House, I'd like to ask about ${a.h.toLowerCase()}.`);
+    if (window.gsap && !matchMedia('(prefers-reduced-motion: reduce)').matches) gsap.from('#aPics img', { y: 16, opacity: 0, duration: .4, stagger: .06 });
+  }
+  $('tags').addEventListener('click', e => { const t = e.target.closest('.tag'); if (t) show(t.dataset.k); });
+  show('outfits');
+  $('ask').addEventListener('submit', e => {
+    e.preventDefault(); const f = e.target;
+    const t = `Hello Marconta Africa House!\nLooking for: ${f.w.value}\nSize: ${f.s.value || '-'}\n${f.h.value}\nNotes: ${f.m.value || '-'}\nName: ${f.n.value}`;
+    window.open(`https://wa.me/${WA}?text=` + encodeURIComponent(t), '_blank');
+  });
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script>
+(function () {
+  if (!window.gsap) return;
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
+    gsap.from('.hero h1, .hero p, .ctas, .owned', { y: 22, opacity: 0, duration: .7, stagger: .1 });
+    gsap.from('.sw', { y: -60, rotate: () => gsap.utils.random(-18, 18), opacity: 0, duration: 1, stagger: .18, ease: 'back.out(1.5)', delay: .3 });
+    gsap.from('.tape', { rotate: 10, y: 40, opacity: 0, duration: .8, scrollTrigger: { trigger: '.fit', start: 'top 75%', once: true } });
+    gsap.from('.label', { rotate: -12, y: 40, opacity: 0, duration: .8, scrollTrigger: { trigger: '.ship', start: 'top 75%', once: true } });
+    gsap.from('.v', { y: 30, opacity: 0, duration: .6, stagger: .12, scrollTrigger: { trigger: '.vgrid', start: 'top 85%', once: true } });
+  });
+})();
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/marconta-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
